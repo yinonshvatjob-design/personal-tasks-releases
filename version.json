@@ -1,6 +1,6 @@
 {
-  "versionCode": 168,
-  "versionName": "1.99.69",
+  "versionCode": 169,
+  "versionName": "1.99.70",
   "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk",
-  "updateDescription": "שדרוג סנכרון פרטי לזמן אמת (כולל מחיקות והשלמות), תיקון בקשת מיקום ובועות סטטוס מיידיות והגנת האזנה זוגית"
+  "updateDescription": "תיקון מקיף לסנכרון המפות והמיקומים בין בני הזוג ולסנכרון הדו-צדדי של Google Keep"
 }
