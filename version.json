@@ -1,6 +1,6 @@
 {
-  "versionCode": 169,
-  "versionName": "1.99.70",
+  "versionCode": 170,
+  "versionName": "1.99.71",
   "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk",
-  "updateDescription": "תיקון מקיף לסנכרון המפות והמיקומים בין בני הזוג ולסנכרון הדו-צדדי של Google Keep"
+  "updateDescription": "תיקון כפילות סמנים במפת בני הזוג וניקוי מיקומי רפאים בענן"
 }
