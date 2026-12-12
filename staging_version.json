@@ -1,6 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "1.99.82",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=181",
-  "updateDescription": "חבילת יציבות מקיפה גלים 1 ו-2: תיקון קריסות רקע והתראות, סנכרון Keep ומפות, קניות, לוח עברי וווידגט"
+  "versionCode": 182,
+  "versionName": "1.99.83",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=182",
+  "updateDescription": "גל 3 ייעול ויציבות: חיסכון סוללה במסך הראשי, הקשחת שיתוף חיצוני, ניקוי WebView ותיקוני ניווט ו-TTS"
 }
