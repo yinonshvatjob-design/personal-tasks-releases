@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "1.99.81",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=180",
-  "updateDescription": "תיקון סופי לקאש הורדת העדכון האוטומטי לגרסה 1.99.81"
+  "versionCode": 181,
+  "versionName": "1.99.82",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=181",
+  "updateDescription": "חבילת יציבות מקיפה גלים 1 ו-2: תיקון קריסות רקע והתראות, סנכרון Keep ומפות, קניות, לוח עברי וווידגט"
 }
