@@ -1,6 +1,6 @@
 {
-  "versionCode": 173,
-  "versionName": "1.99.74",
+  "versionCode": 174,
+  "versionName": "1.99.75",
   "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk",
-  "updateDescription": "עדכון גרסה שגרתי לשיפור היציבות וביצועים."
+  "updateDescription": "זיהוי עדכונים אוטומטי בזמן אמת והורדה שקטה ברקע ללא צורך בחיפוש ידני"
 }
