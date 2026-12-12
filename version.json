@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "1.99.76",
+  "versionCode": 176,
+  "versionName": "1.99.77",
   "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk",
-  "updateDescription": "תיקון אימות והתקנת עדכונים שקטים ברקע עם גיבוי אוטומטי מלא"
+  "updateDescription": "גרסת אימות למנגנון העדכון השקט האוטומטי"
 }
