@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "1.99.72",
+  "versionCode": 172,
+  "versionName": "1.99.73",
   "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk",
-  "updateDescription": "ניקוי בטוח של משימות Google Keep מנותקות ושאלת אישור בעת ניתוק חשבון Keep"
+  "updateDescription": "מנגנון עדכון שקט ומהיר ברקע עם התקנה בלחיצה אחת (PackageInstaller)"
 }
