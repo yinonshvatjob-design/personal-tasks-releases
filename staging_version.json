@@ -1,6 +1,6 @@
 {
-  "versionCode": 185,
-  "versionName": "1.99.86",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=185",
-  "updateDescription": "העלאת כפתור רשימת קניות בתפריט הצדדי אל מתחת לקטגוריית עבודה"
+  "versionCode": 186,
+  "versionName": "1.99.87",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=186",
+  "updateDescription": "מוד סופר חכם: מתג תצוגה לפי מסלול רציף או לפי מחלקות עם למידת סדר מוצרים ומחלקות וסנכרון זוגי בענן"
 }
