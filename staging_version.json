@@ -1,6 +1,6 @@
 {
-  "versionCode": 188,
-  "versionName": "1.99.89",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=188",
-  "updateDescription": "תיקון תצוגת המפה בבחירת מיקום והוספת שורת חיפוש כתובת בעברית"
+  "versionCode": 189,
+  "versionName": "1.99.90",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=189",
+  "updateDescription": "תיקון שמירת גיבוי הענן האישי והוספת הצגת יעד הגיבוי ושיתוף קובץ גיבוי לדרייב ולוואטסאפ"
 }
