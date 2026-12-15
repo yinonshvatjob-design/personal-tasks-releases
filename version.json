@@ -1,6 +1,6 @@
 {
-  "versionCode": 184,
-  "versionName": "1.99.85",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=184",
-  "updateDescription": "תיקון מקלדת ברשימת הקניות כך ששורת הוספת המוצר עולה מעל המקלדת ואינה מוסתרת"
+  "versionCode": 185,
+  "versionName": "1.99.86",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=185",
+  "updateDescription": "העלאת כפתור רשימת קניות בתפריט הצדדי אל מתחת לקטגוריית עבודה"
 }
