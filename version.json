@@ -1,6 +1,6 @@
 {
-  "versionCode": 187,
-  "versionName": "1.99.88",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=187",
-  "updateDescription": "גרסה 1.99.88: מיקומי עבודה נפרדים וחיווי יציאה הביתה בווידגט, זמני כניסת שבת והשתקה בשבת וחג, וגיבוי אוטומטי מלא לענן עם שחזור"
+  "versionCode": 188,
+  "versionName": "1.99.89",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=188",
+  "updateDescription": "תיקון תצוגת המפה בבחירת מיקום והוספת שורת חיפוש כתובת בעברית"
 }
