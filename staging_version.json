@@ -1,6 +1,6 @@
 {
-  "versionCode": 196,
-  "versionName": "1.99.97",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=196",
-  "updateDescription": "תיקון קטיעת משפטים בהקלטה קולית ושיפור דיוק הניתוח בעברית עם השארת המהירות הגבוהה"
+  "versionCode": 197,
+  "versionName": "1.99.98",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=197",
+  "updateDescription": "גל 1 תיקוני באגים קריטיים גיבוי ושחזור התראות ושבת דף יומי סיווג קניות וייצוב הקלטה קולית"
 }
