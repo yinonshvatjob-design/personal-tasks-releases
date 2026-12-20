@@ -1,6 +1,6 @@
 {
-  "versionCode": 199,
-  "versionName": "1.99.100",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=199",
-  "updateDescription": "סימון משימות קיימות כבוצעו בהקלטה קולית כשמדווחים בעבר למשל התקשרתי לסבתא או שילמתי חשמל"
+  "versionCode": 200,
+  "versionName": "1.99.101",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=200",
+  "updateDescription": "תיקון חיבור מענה קולי לשעון סמסונג ללא התקנה על השעון עם אישור חוזר וכפתור שליחה בהגדרות"
 }
