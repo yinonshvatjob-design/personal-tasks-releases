@@ -1,6 +1,6 @@
 {
-  "versionCode": 202,
-  "versionName": "1.99.103",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=202",
-  "updateDescription": "הצגת כרטיסיית איש קשר מצורף עם שם מספר טלפון וחיוג ישיר בפרטי המשימה"
+  "versionCode": 203,
+  "versionName": "1.99.104",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=203",
+  "updateDescription": "שעון מעורר חכם ללא שבת וביטול למחר כרטיסיית צפייה ופעולה למשימות וכפתורי וואטסאפ וסמס ישירים בהתראות"
 }
