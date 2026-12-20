@@ -1,6 +1,6 @@
 {
-  "versionCode": 192,
-  "versionName": "1.99.93",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=192",
-  "updateDescription": "תיקון ניווט מדויק בלחיצה מווידגט ומהתראות קופצות ישירות למשימה, לקניות או למפת בני הזוג"
+  "versionCode": 193,
+  "versionName": "1.99.94",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=193",
+  "updateDescription": "הורדה אוטומטית מרשימת הקניות בהקלטה קולית כשמקליטים קניתי או לקחתי מוצרים"
 }
