@@ -1,6 +1,6 @@
 {
-  "versionCode": 190,
-  "versionName": "1.99.91",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=190",
-  "updateDescription": "גרסה 1.99.91: חיפוש כתובות חכם בעברית עם דקירה מדויקת במפה, סיכה שעוקבת אחרי הזזת המפה ומרכוז תוויות מקומות מועדפים"
+  "versionCode": 191,
+  "versionName": "1.99.92",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=191",
+  "updateDescription": "הוספת מחלקת תבלינים בקניות עם סיווג חכם ותיקון החזרת פריטים מנקנה לאחרונה"
 }
