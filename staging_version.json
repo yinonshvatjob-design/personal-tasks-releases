@@ -1,6 +1,6 @@
 {
-  "versionCode": 204,
-  "versionName": "1.99.105",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=204",
-  "updateDescription": "תיקון שעון מעורר יומי ללא שבת אוטומטית ושעות יום כברירת מחדל כל עוד לא נאמר בערב"
+  "versionCode": 205,
+  "versionName": "1.99.106",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=205",
+  "updateDescription": "זיהוי טבעי בעברית לביטול או דילוג על שעון מעורר למחר בלי לפתוח משימה חדשה"
 }
