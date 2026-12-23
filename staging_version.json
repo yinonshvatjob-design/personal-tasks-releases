@@ -1,6 +1,6 @@
 {
-  "versionCode": 206,
-  "versionName": "1.99.107",
-  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=206",
-  "updateDescription": "שדרוג חיפוש אנשי קשר למנוע החייגן הרשמי ובקשת הרשאת אנשי קשר אוטומטית בפעם הראשונה"
+  "versionCode": 207,
+  "versionName": "1.99.108",
+  "apkUrl": "https://raw.githubusercontent.com/yinonshvatjob-design/personal-tasks-releases/main/app-debug-multi.apk?v=207",
+  "updateDescription": "שמירת מסך דלוק במוד סופר כמו ווייז ותיקון עדכון מיקום ברקע ובתוך מבנה סגור"
 }
